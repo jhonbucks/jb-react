@@ -18,9 +18,9 @@ export default function Index() {
       <Navbar />
       {/* <Hero /> */}
       <BannerImageCTAFullAnimate
-        src="/images/noahart1106.gif"
+        src="/images/art027.png"
         // src="/images/noahart1106.gif"
-        href="/artbooknoah"
+        href="/art"
         buttonText="Saiba mais"
         alt="Banner Noah"
       />{' '}
@@ -58,8 +58,8 @@ export default function Index() {
             }}
           >
             <BannerImageCTAFull
-              src="/images/artbook.png"
-              href="/art"
+              src="/images/noahart.png"
+              href="/artbooknoah"
               buttonText="Ver detalhes"
               alt="Banner Noah"
             />
