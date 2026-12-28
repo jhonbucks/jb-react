@@ -18,12 +18,12 @@ export default function Index() {
       <Navbar />
       {/* <Hero /> */}
       <BannerImageCTAFullAnimate
-        src="/images/art027.png"
+        src="/images/nimbo.gif"
         // src="/images/noahart1106.gif"
-        href="/art"
-        buttonText="Saiba mais"
+        href="#"
+        buttonText="."
         alt="Banner Noah"
-      />{' '}
+      />
       <br />
       <section style={{ margin: 0, padding: 0 }}>
         <div style={{ maxWidth: 1200, margin: '0 auto' }}>
@@ -58,8 +58,8 @@ export default function Index() {
             }}
           >
             <BannerImageCTAFull
-              src="/images/noahart.png"
-              href="/artbooknoah"
+              src="/images/art027.png"
+              href="/art"
               buttonText="Ver detalhes"
               alt="Banner Noah"
             />
